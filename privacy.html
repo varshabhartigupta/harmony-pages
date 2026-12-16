@@ -52,7 +52,7 @@ footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid #E8DCC8; fon
 <tr><td>Your forecasts, your weeks together and the reasons behind each suggestion</td><td>To show them to you</td></tr>
 <tr><td>Your look-back answers (the buttons you tap, such as "A bit tense")</td><td>To show "What's working" and to put suggestions that helped first</td></tr>
 <tr><td>Your settings and notification times</td><td>To run the app the way you set it</td></tr>
-<tr><td>Your Google or Apple sign-in: the name and email from that account, and which one you used. With Google, a sign-in token, which Google's sign-in software keeps in the iPhone's Keychain. With Apple, Apple's account number for Harmony; Apple's sign-in token is held only in the app's memory for a few minutes and never stored</td><td>To keep you signed in and show your account in Settings</td></tr>
+<tr><td>Your Google or Apple sign-in: the name and email from that account, and which one you used. <strong>Harmony's own sign-in</strong>, which our server gives the app after checking your Google or Apple sign-in once: it carries your email, your Google or Apple account number and which one you used, lasts 30 days, is renewed quietly while you keep using Harmony, and ends when you sign out or delete your account. It is kept in the iPhone's Keychain, on this iPhone only. With Google, also Google's sign-in token, which Google's sign-in software keeps in the iPhone's Keychain. With Apple, Apple's account number for Harmony; Apple's own sign-in token is held only in the app's memory for a few minutes and never stored</td><td>To keep you signed in and show your account in Settings</td></tr>
 <tr><td>A random number for each of you ("chart keys")</td><td>Sent with each forecast request in place of your names. Our server keeps nothing under them. Kept in the iPhone's Keychain</td></tr>
 </tbody></table></div>
 <p>Morning and evening notifications are made on the iPhone from forecasts it already holds. Nothing is sent to create them.</p>
@@ -74,6 +74,7 @@ footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid #E8DCC8; fon
 <tbody>
 <tr><td>Your sign-in email or account number on the <strong>invite list</strong></td><td>So only invited testers can use the beta and its paid astrology services</td><td>Until you leave the beta or it ends</td></tr>
 <tr><td>A <strong>usage count</strong> stored under a one-way code that can't be turned back into your email</td><td>To stop anyone using up the beta's budget</td><td>90 days</td></tr>
+<tr><td>A <strong>sign-out record</strong>: only the time you last signed out or deleted your account, under the same one-way code. No sign-in itself is kept on our server</td><td>So that Harmony sign-ins made before then stop working, on any phone</td><td>31 days</td></tr>
 <tr><td><strong>Server records</strong> (time, which address was called, whether it worked, how long it took). They hold no emails, birth details or answers. Our host may also keep internet (IP) addresses for a short time to protect the service from attacks</td><td>To keep the service working and secure</td><td>30 days</td></tr>
 </tbody></table></div>
 <p><strong>Only if you choose Help Harmony learn:</strong></p>
@@ -114,11 +115,13 @@ footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid #E8DCC8; fon
 <thead><tr><th>What</th><th>Kept for</th></tr></thead>
 <tbody>
 <tr><td>Everything on your iPhone</td><td>Until you delete it (Settings › Privacy) or delete the app</td></tr>
+<tr><td>Harmony's own sign-in on your iPhone</td><td>30 days, renewed while you use Harmony; removed at once when you sign out or delete your account. If you delete the app without signing out, iOS may keep it in the Keychain until its 30 days end or you install Harmony again, which removes it</td></tr>
 <tr><td>Your email, the suggestions shown to you and your answers (Help Harmony learn)</td><td>While you use Harmony, then <strong>deleted automatically 12 months after you last open it</strong></td></tr>
 <tr><td>Your email if you agreed but never got a forecast</td><td>90 days</td></tr>
 <tr><td>Your birth details and charts on our server</td><td>Not kept at all: dropped as soon as your forecast is sent</td></tr>
 <tr><td>Invite list entry</td><td>Until you leave the beta or it ends</td></tr>
 <tr><td>Usage count</td><td>90 days</td></tr>
+<tr><td>Sign-out record (a time under a one-way code)</td><td>31 days, also after you delete your account</td></tr>
 <tr><td>Server records (no emails, birth details or answers)</td><td>30 days</td></tr>
 <tr><td>Our server's backups</td><td>Deleted data leaves them <strong>within 30 days</strong></td></tr>
 <tr><td>When the beta ends</td><td>We delete what is no longer needed, or keep only counts that cannot identify anyone</td></tr>
@@ -154,7 +157,8 @@ footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid #E8DCC8; fon
 <li>The app can only <strong>send</strong> answers to our server, never read them back. Only Varsha Bharti can read the stored answers, using an account protected by two-step sign-in.</li>
 <li>Our server keeps no birth details or charts, so none can be linked to an email.</li>
 <li>Server records hold no emails, birth details, answers, random numbers or sign-in tokens.</li>
-<li>On your iPhone, the chart keys and Google's sign-in tokens are in the Keychain. No Apple sign-in token is stored.</li>
+<li>Our server keeps no sign-in. Harmony's own sign-in is signed with a key that only our server can use; the key is never in the app.</li>
+<li>On your iPhone, the chart keys, Harmony's own sign-in and Google's sign-in tokens are in the Keychain. Apple's own sign-in token is never stored.</li>
 </ul>
 <p>If a breach affects your data, we will tell you without delay: what happened, what it means for you, and what to do. We will also tell the authorities where the law requires it.</p>
 <h2 id="10-changes-to-this-notice">10. Changes to this notice</h2>
